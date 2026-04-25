@@ -21,7 +21,7 @@ function createWindow() {
       contextIsolation: true,   // 启用上下文隔离
     },
     show: false,           // 先隐藏窗口，加载完再显示，避免白屏
-    title: 'CutGo - 秒剧', // 窗口标题
+    title: 'cutnow - 秒剧', // 窗口标题
   });
 
   // url 根据环境可以区分 dev/prod，现暂时都用 DEV_URL
